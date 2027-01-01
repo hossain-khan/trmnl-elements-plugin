@@ -1,18 +1,18 @@
 {
   "element": {
-    "atomic_number": "12",
-    "symbol": "Mg",
-    "name": "Magnesium",
-    "atomic_mass": "24.305",
-    "category": "Alkaline earth metal",
-    "standard_state": "Solid",
-    "electron_configuration": "[Ne]3s2",
-    "electronegativity": "1.31",
-    "melting_point": "923 K",
-    "boiling_point": "1363 K",
-    "density": "1.74",
-    "oxidation_states": "+2",
-    "year_discovered": "1808",
-    "updated_at": "2026-12-31T02:07:00.084Z"
+    "atomic_number": "2",
+    "symbol": "He",
+    "name": "Helium",
+    "atomic_mass": "4.00260",
+    "category": "Noble gas",
+    "standard_state": "Gas",
+    "electron_configuration": "1s2",
+    "electronegativity": "N/A",
+    "melting_point": "0.95 K",
+    "boiling_point": "4.22 K",
+    "density": "0.0001785",
+    "oxidation_states": "0",
+    "year_discovered": "1868",
+    "updated_at": "2027-01-01T02:07:10.385Z"
   }
 }
